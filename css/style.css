@@ -1,0 +1,80 @@
+@import url(./vars.css);
+@import url(./fonts.css);
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    min-height: 100vh;
+    font-size: var(--main-font-size);
+    font-family: var(--main-font-family);
+    color: #000;
+}
+
+.container {
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+.menu__list {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.lang {
+    padding-right: 50px;
+    font-family: 'Tourney';
+}
+
+a {
+    text-decoration: none;
+    color: #000;
+}
+
+.menu__link {
+    padding-right: 10px;
+    font-family: 'Staatliches';
+}
+
+.title {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    padding: 30px 0 40px;
+    font-family: 'Francois One';
+    font-size: 36px;
+    text-transform: uppercase;
+    letter-spacing: 4%;
+}
+
+p {
+    font-family: 'PT Sans';
+    font-size: 28px;
+    line-height: 48px;
+    padding-bottom: 40px;
+}
+
+.chapter {
+   font-family: 'Farro';
+    font-size: 16px;
+    transform: translateY(-20px);
+}
+
+.bg__text {
+    background-color: rgb(213, 212, 212);
+}

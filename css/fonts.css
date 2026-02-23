@@ -1,0 +1,62 @@
+@font-face {
+    font-family: 'Tourney';
+    src: local('Tourney Thin'), local('Tourney-Thin'),
+        url('../assets/fonts/Tourney/Tourney-Thin.woff') format('woff'),
+        url('../assets/fonts/Tourney/Tourney-Thin.woff2') format('woff2'),;
+    font-weight: 600;
+    font-style: normal;
+  }
+
+  @font-face {
+    font-family: 'PT Sans';
+    src: url('../assets/fonts/PTSens/PTSans-Bold.woff2') format('woff2'),
+        url('../assets/fonts/PTSens/PTSans-Bold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'PT Sans';
+    src: url('../assets/fonts/PTSens/PTSans-Regular.woff2') format('woff2'),
+        url('../assets/fonts/PTSens/PTSans-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'PT Sans';
+    src: url('../assets/fonts/PTSens/PTSans-Italic.woff2') format('woff2'),
+        url('../assets/fonts/PTSens/PTSans-Italic.woff') format('woff');
+    font-weight: normal;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Staatliches';
+    src: url('../assets/fonts/Staatliches/Staatliches-Regular.woff2') format('woff2'),
+        url('../assets/fonts/Staatliches/Staatliches-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Farro';
+    src: url('../assets/fonts/Farro/Farro-Light.woff2') format('woff2'),
+        url('../assets/fonts/Farro/Farro-Light.woff') format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Francois One';
+    src: url('../assets/fonts/FrancoisOne/FrancoisOne-Regular.woff2') format('woff2'),
+        url('../assets/fonts/FrancoisOne/FrancoisOne-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
